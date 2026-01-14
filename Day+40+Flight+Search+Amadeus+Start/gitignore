@@ -1,0 +1,6 @@
+
+.env
+__pycache__/
+*.pyc
+.DS_Store
+git rm --cached Day+40+Flight+Search+Amadeus+Start/.env
